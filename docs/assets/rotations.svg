@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" role="img" aria-labelledby="title description">
+  <title id="title">Geometric dynamics</title>
+  <desc id="description">An abstract rotating body with orbital trajectories. This is a conceptual illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#263b3a"/><stop offset="1" stop-color="#535b4d"/></linearGradient>
+    <linearGradient id="orbit"><stop stop-color="#abd9b7"/><stop offset="1" stop-color="#e9bf96"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#edf9e9" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="720" height="470" fill="url(#bg)"/>
+  <rect width="720" height="470" fill="url(#grid)"/>
+  <g transform="translate(360 225)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="150" stroke="#d7ebd2" stroke-opacity=".14"/>
+    <circle r="110" stroke="#d7ebd2" stroke-opacity=".14"/>
+    <path d="M-195 0H195M0-195V195" stroke="#d7ebd2" stroke-opacity=".12"/>
+    <ellipse rx="220" ry="92" transform="rotate(-22)" stroke="url(#orbit)" stroke-width="2.5"/>
+    <ellipse rx="182" ry="75" transform="rotate(39)" stroke="#cfddb8" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M0-94L82-46V47L0 96L-82 47V-46Z M-82-46L0 0L82-46 M0 0V96" fill="#c7e1bd" fill-opacity=".08" stroke="#e1efd1" stroke-width="3"/>
+    <path d="M0 0L125-69M0 0L-119-62M0 0V122" stroke="#bce3ba" stroke-width="2"/>
+    <circle r="6" fill="#eef6d9" stroke="none"/>
+    <circle cx="184" cy="-95" r="6" fill="#eab18c" stroke="none"/>
+    <circle cx="-192" cy="12" r="5" fill="#bee1b9" stroke="none"/>
+  </g>
+  <g fill="#d6e8d0" font-family="Arial,sans-serif" font-size="10" letter-spacing="2"><text x="35" y="46">ROTATION / GEOMETRY / TIME</text><text x="35" y="65" opacity=".58">CONCEPTUAL STUDY</text></g>
+</svg>

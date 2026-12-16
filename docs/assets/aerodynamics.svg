@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" role="img" aria-labelledby="title description">
+  <title id="title">Aerodynamics and scientific machine learning</title>
+  <desc id="description">An abstract airfoil surrounded by flowing contour lines. This is a conceptual illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#203a3b"/><stop offset="1" stop-color="#355a54"/></linearGradient>
+    <linearGradient id="flow"><stop stop-color="#9bd1b8"/><stop offset=".55" stop-color="#d9e8af"/><stop offset="1" stop-color="#eea87c"/></linearGradient>
+    <linearGradient id="foil" x2="0" y2="1"><stop stop-color="#eaf3d6"/><stop offset="1" stop-color="#95bba3"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#edf9e9" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="720" height="470" fill="url(#bg)"/>
+  <rect width="720" height="470" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#flow)" stroke-linecap="round">
+    <path d="M-20 112C120 112 176 77 310 77S540 120 740 110" opacity=".25"/>
+    <path d="M-20 137C120 137 176 98 310 98S540 145 740 135" opacity=".35"/>
+    <path d="M-20 162C120 162 178 118 310 118S540 170 740 160" opacity=".45"/>
+    <path d="M-20 187C120 187 180 138 310 138S540 195 740 185" opacity=".65" stroke-width="1.5"/>
+    <path d="M-20 212C120 212 182 158 310 158S540 220 740 210" opacity=".9" stroke-width="2"/>
+    <path d="M-20 276C120 276 185 323 310 323S540 272 740 282" opacity=".9" stroke-width="2"/>
+    <path d="M-20 300C120 300 183 346 310 346S540 296 740 306" opacity=".65" stroke-width="1.5"/>
+    <path d="M-20 324C120 324 181 367 310 367S540 320 740 330" opacity=".45"/>
+    <path d="M-20 348C120 348 179 388 310 388S540 344 740 354" opacity=".35"/>
+  </g>
+  <path d="M116 250C178 226 250 193 335 192C429 190 527 216 610 247C514 238 432 248 346 263C260 279 185 278 116 250Z" fill="url(#foil)" stroke="#eff9da" stroke-width="2"/>
+  <path d="M130 250C235 238 375 213 570 241" fill="none" stroke="#f8ffe9" stroke-opacity=".6" stroke-width="2"/>
+  <g fill="#d6e8d0" font-family="Arial,sans-serif" font-size="10" letter-spacing="2"><text x="35" y="46">FLOW / GEOMETRY / PREDICTION</text><text x="35" y="65" opacity=".58">CONCEPTUAL STUDY</text></g>
+</svg>

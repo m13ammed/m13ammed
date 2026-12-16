@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" role="img" aria-labelledby="title description">
+  <title id="title">Generative structural design</title>
+  <desc id="description">An abstract branching structure with stress-field contours. This is a conceptual illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#213e39"/><stop offset="1" stop-color="#3d6553"/></linearGradient>
+    <linearGradient id="structure" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#deedbd"/><stop offset=".5" stop-color="#91c899"/><stop offset="1" stop-color="#e0e6b6"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#edf9e9" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="720" height="470" fill="url(#bg)"/>
+  <rect width="720" height="470" fill="url(#grid)"/>
+  <g fill="none" stroke="#d7f0cd" stroke-opacity=".19">
+    <path d="M-50 128C130 48 195 56 333 125S566 215 776 92"/>
+    <path d="M-50 155C130 75 195 83 333 152S566 242 776 119"/>
+    <path d="M-50 182C130 102 195 110 333 179S566 269 776 146"/>
+    <path d="M-50 209C130 129 195 137 333 206S566 296 776 173"/>
+    <path d="M-50 236C130 156 195 164 333 233S566 323 776 200"/>
+    <path d="M-50 263C130 183 195 191 333 260S566 350 776 227"/>
+    <path d="M-50 290C130 210 195 218 333 287S566 377 776 254"/>
+    <path d="M-50 317C130 237 195 245 333 314S566 404 776 281"/>
+  </g>
+  <g fill="none" stroke="url(#structure)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M105 330C145 320 158 291 186 253S270 174 353 141C436 174 519 228 557 275S587 320 620 330" stroke-width="31"/>
+    <path d="M165 312C223 310 267 289 301 250L353 141M353 141L406 250C440 289 484 310 555 312" stroke-width="20"/>
+    <path d="M186 253C239 234 286 228 353 230C420 228 470 234 530 253M301 250L353 304L406 250M165 312H555" stroke-width="13"/>
+  </g>
+  <g fill="#e2efc4"><circle cx="353" cy="141" r="8"/><circle cx="165" cy="312" r="7"/><circle cx="555" cy="312" r="7"/></g>
+  <path d="M353 74V116M340 103L353 116L366 103" fill="none" stroke="#e6ab83" stroke-width="3"/>
+  <g fill="#d6e8d0" font-family="Arial,sans-serif" font-size="10" letter-spacing="2"><text x="35" y="46">DESIGN / STRUCTURE / LEARNING</text><text x="35" y="65" opacity=".58">CONCEPTUAL STUDY</text></g>
+  <g fill="none" stroke="#e2efc4" stroke-opacity=".48"><path d="M82 350H640M104 356V345M620 356V345"/><circle cx="353" cy="141" r="26"/></g>
+</svg>
