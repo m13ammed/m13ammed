@@ -1,16 +1,62 @@
-### Hi there 👋
+# Mohammad Rashed
 
-<!--
-**m13ammed/m13ammed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Machine Learning Engineer | Doctoral Researcher at BMW and TUM**
 
-Here are some ideas to get you started:
+I work at the intersection of machine learning, physics and engineering design:
+from generative models for topology optimisation to scientific ML and 3D computer
+vision. I am interested in making AI models useful for real engineering problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Google Scholar](https://scholar.google.com/citations?user=2NjcHjMAAAAJ) ·
+[LinkedIn](https://www.linkedin.com/in/mohammad-rashed-21a4881a5/)
+
+![Research areas: generative design, scientific machine learning and 3D vision](assets/research-map.svg)
+
+## Selected work
+
+### Generative topology optimisation
+
+**TopoTransformer · ICML 2026 · First author**
+
+Sensitivity-conditioned flow matching for predicting structural and fluid
+topologies, with inference-time control over material budgets and spatial constraints.
+
+[Paper](https://proceedings.mlr.press/v306/rashed26a.html) ·
+[Project page](https://tum-pbs.github.io/topotransformer/) ·
+[Code](https://github.com/tum-pbs/topotransformer)
+
+### Learning aerodynamic surrogates
+
+**AeroTransformer · AIAA Journal 2026 · Co-author**
+
+Foundation-model-style aerodynamic prediction for 3D wing design, combining
+pretraining across diverse geometries with task-specific fine-tuning.
+
+[Paper](https://doi.org/10.2514/1.J066861) ·
+[Open paper](https://arxiv.org/abs/2604.18062) ·
+[Code](https://github.com/tum-pbs/AeroTransformer) ·
+[Interactive demo](https://webwing.pbs.cit.tum.de/)
+
+### Forecasting 3D rotational dynamics
+
+**ICCV 2025 Oral · Equal-contribution author**
+
+Neural controlled differential equations for forecasting rotations from noisy
+observations in non-conservative dynamical systems.
+
+[Paper](https://mlanthology.org/iccv/2025/bastian2025iccv-forecasting/) ·
+[Project page](https://bastianlb.github.io/forecasting-rotational-dynamics/) ·
+[Code](https://github.com/bastianlb/forecasting-rotational-dynamics)
+
+### 6D pose estimation
+
+Exploring learned functional maps for estimating the poses of objects from
+previously unseen categories.
+
+[Code](https://github.com/m13ammed/6D-Pose-Estimation-for-Unseen-Categories)
+
+## Tools and interests
+
+**Methods:** Generative AI · Flow matching · Scientific ML · Computer vision ·
+3D deep learning · Differentiable physics
+
+**Tools:** Python · PyTorch · JAX · C++ · Git · Docker
