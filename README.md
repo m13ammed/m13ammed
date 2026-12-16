@@ -17,6 +17,8 @@ vision. I am interested in making AI models useful for real engineering problems
 
 **TopoTransformer · ICML 2026 · First author**
 
+![Conceptual illustration of a topology-optimised structure under a load](assets/topology.svg)
+
 Sensitivity-conditioned flow matching for predicting structural and fluid
 topologies, with inference-time control over material budgets and spatial constraints.
 
@@ -27,6 +29,8 @@ topologies, with inference-time control over material budgets and spatial constr
 ### Learning aerodynamic surrogates
 
 **AeroTransformer · AIAA Journal 2026 · Co-author**
+
+![Conceptual illustration of a wing and surrounding airflow](assets/aerodynamics.svg)
 
 Foundation-model-style aerodynamic prediction for 3D wing design, combining
 pretraining across diverse geometries with task-specific fine-tuning.
@@ -40,6 +44,8 @@ pretraining across diverse geometries with task-specific fine-tuning.
 
 **ICCV 2025 Oral · Equal-contribution author**
 
+![Conceptual illustration of a rotating rigid body and its trajectory](assets/rotations.svg)
+
 Neural controlled differential equations for forecasting rotations from noisy
 observations in non-conservative dynamical systems.
 
@@ -48,6 +54,8 @@ observations in non-conservative dynamical systems.
 [Code](https://github.com/bastianlb/forecasting-rotational-dynamics)
 
 ### 6D pose estimation
+
+![Conceptual illustration of an object pose and coordinate axes](assets/pose.svg)
 
 Exploring learned functional maps for estimating the poses of objects from
 previously unseen categories.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Aerodynamic surrogate modelling</title>
+  <desc id="desc">A conceptual wing shape surrounded by coloured airflow lines.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111c34"/><stop offset="1" stop-color="#203555"/></linearGradient>
+    <linearGradient id="flow"><stop stop-color="#56d9cf"/><stop offset=".55" stop-color="#82baff"/><stop offset="1" stop-color="#d0a4ff"/></linearGradient>
+    <linearGradient id="wing" x2="0" y2="1"><stop stop-color="#e2f5ff"/><stop offset="1" stop-color="#6488a9"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+  </defs>
+  <rect width="1000" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="230" rx="14" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="42" y="53" fill="#a5c9ff" font-size="13" font-weight="700" letter-spacing="2">SCIENTIFIC MACHINE LEARNING</text>
+    <text x="42" y="96" fill="#f3f8ff" font-size="29" font-weight="700">AeroTransformer</text>
+    <text x="42" y="126" fill="#b6c8dd" font-size="17">Learning aerodynamics across shapes</text>
+    <text x="42" y="198" fill="#93a6bc" font-size="11" letter-spacing="1.5">CONCEPTUAL ILLUSTRATION</text>
+  </g>
+  <g fill="none" stroke="url(#flow)" stroke-linecap="round">
+    <path d="M485 50C610 50 640 30 740 30S865 55 960 54" stroke-width="2" opacity=".55"/>
+    <path d="M485 77C607 77 635 46 743 49S868 79 960 80" stroke-width="3" opacity=".8"/>
+    <path d="M485 105C593 105 631 64 742 68S866 105 960 106" stroke-width="3"/>
+    <path d="M485 148C602 148 643 176 752 169S870 145 960 145" stroke-width="3"/>
+    <path d="M485 176C604 176 645 198 757 190S879 171 960 172" stroke-width="2" opacity=".65"/>
+  </g>
+  <path d="M555 128C605 119 660 98 715 92C777 85 842 100 905 126C830 119 775 124 711 135C651 145 601 143 555 128Z" fill="url(#wing)" stroke="#d7efff" stroke-width="2"/>
+  <path d="M570 128C650 121 754 105 878 122" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="2"/>
+</svg>

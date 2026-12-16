@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Forecasting rotational dynamics</title>
+  <desc id="desc">A conceptual wireframe body with orbital paths showing rotation.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c30"/><stop offset="1" stop-color="#302a50"/></linearGradient>
+    <linearGradient id="orbit"><stop stop-color="#7ee0d1"/><stop offset="1" stop-color="#cba8ff"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+  </defs>
+  <rect width="1000" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="230" rx="14" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="42" y="53" fill="#c6b8ff" font-size="13" font-weight="700" letter-spacing="2">GEOMETRY &amp; DYNAMICS</text>
+    <text x="42" y="96" fill="#f3f8ff" font-size="29" font-weight="700">Rotations in SO(3)</text>
+    <text x="42" y="126" fill="#c7c4dd" font-size="17">Forecasting motion from observations</text>
+    <text x="42" y="198" fill="#aaa0bf" font-size="11" letter-spacing="1.5">CONCEPTUAL ILLUSTRATION</text>
+  </g>
+  <g transform="translate(730 115)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse rx="176" ry="62" transform="rotate(-18)" stroke="url(#orbit)" stroke-width="2.5" opacity=".75"/>
+    <ellipse rx="137" ry="51" transform="rotate(32)" stroke="#a9b5ff" stroke-width="2" opacity=".65"/>
+    <path d="M0-57L49-29V28L0 57L-49 28V-29Z M-49-29L0 0L49-29 M0 0V57" fill="#7c93dd" fill-opacity=".12" stroke="#d5ddff" stroke-width="3"/>
+    <path d="M0 0L71-39M0 0L-67-35M0 0V70" stroke="#75e4d7" stroke-width="2"/>
+    <circle cx="0" cy="0" r="4" fill="#fff" stroke="#fff"/>
+    <circle cx="141" cy="-64" r="5" fill="#e1c4ff" stroke="#e1c4ff"/>
+    <circle cx="-153" cy="5" r="4" fill="#83e9d8" stroke="#83e9d8"/>
+  </g>
+</svg>

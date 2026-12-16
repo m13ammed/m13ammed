@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Generative topology optimisation</title>
+  <desc id="desc">A conceptual load-bearing structure connecting two supports.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1c2d"/><stop offset="1" stop-color="#183c48"/></linearGradient>
+    <linearGradient id="beam"><stop stop-color="#48d6ca"/><stop offset="1" stop-color="#9be6b8"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1000" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="230" rx="14" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="42" y="53" fill="#80dfd3" font-size="13" font-weight="700" letter-spacing="2">GENERATIVE DESIGN</text>
+    <text x="42" y="96" fill="#f3f8ff" font-size="29" font-weight="700">TopoTransformer</text>
+    <text x="42" y="126" fill="#b3c9d4" font-size="17">Constraints to structural form</text>
+    <text x="42" y="198" fill="#8da7b7" font-size="11" letter-spacing="1.5">CONCEPTUAL ILLUSTRATION</text>
+  </g>
+  <g transform="translate(505 25)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 160H435" stroke="#7193a3" stroke-width="2"/>
+    <path d="M53 160L96 153L161 98L229 58L297 98L362 153L405 160" stroke="url(#beam)" stroke-width="18"/>
+    <path d="M96 153L229 58L362 153M96 153H362M161 98H297M161 98L229 151L297 98" stroke="#b1f5d6" stroke-width="6"/>
+    <path d="M37 178L53 160L69 178ZM389 178L405 160L421 178Z" fill="#75d9cf" stroke="#75d9cf" stroke-width="2"/>
+    <path d="M229 6V39M218 28L229 40L240 28" stroke="#ffcb7c" stroke-width="4"/>
+    <circle cx="229" cy="58" r="7" fill="#ffcb7c" stroke="#ffcb7c"/>
+  </g>
+</svg>
