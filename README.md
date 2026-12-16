@@ -53,6 +53,17 @@ observations in non-conservative dynamical systems.
 [Project page](https://bastianlb.github.io/forecasting-rotational-dynamics/) ·
 [Code](https://github.com/bastianlb/forecasting-rotational-dynamics)
 
+### Semantic segmentation with radiance fields
+
+![Conceptual illustration of a semantically segmented indoor scene](assets/segmentation.svg)
+
+With Karim ElGhandour, explored Plenoxel radiance-field features alongside RGB
+for semantic segmentation, and developed a synthetic-view generation pipeline
+for underrepresented classes.
+
+[Code](https://github.com/m13ammed/Semantic-Segmentation-using-Implicit-Representation) ·
+[Report](https://github.com/m13ammed/Semantic-Segmentation-using-Implicit-Representation/blob/main/static/FinalReport.pdf)
+
 ### 6D pose estimation
 
 ![Conceptual illustration of an object pose and coordinate axes](assets/pose.svg)
